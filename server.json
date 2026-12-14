@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Rynix01/mcapitr-minecraft-server-status-mcp",
+  "description": "Official MCP server for MCAPI.TR — query Java, Legacy, and Bedrock (RakNet & NetherNet) Minecraft servers, Minecraft 26.4 connection IDs, diagnostics, history, trends, and banners.",
+  "repository": {
+    "url": "https://github.com/Rynix01/mcapitr-minecraft-server-status-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcapitr-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

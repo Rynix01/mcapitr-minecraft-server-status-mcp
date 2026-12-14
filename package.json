@@ -1,0 +1,55 @@
+{
+  "name": "mcapitr-mcp",
+  "version": "0.1.0",
+  "description": "Official Model Context Protocol (MCP) server for MCAPI.TR — query Java, Legacy, and Bedrock (RakNet & NetherNet) Minecraft servers, Minecraft 26.4 connection IDs, diagnostics, history, trends, and live banners from AI assistants.",
+  "mcpName": "io.github.Rynix01/mcapitr-minecraft-server-status-mcp",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "mcapitr-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "minecraft",
+    "mcapi",
+    "minecraft-server-status",
+    "bedrock",
+    "nethernet",
+    "claude",
+    "cursor",
+    "official-sdk"
+  ],
+  "author": "MCAPI.TR (Nexuby Software Services)",
+  "license": "MIT",
+  "homepage": "https://mcapi.tr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rynix01/mcapitr-minecraft-server-status-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rynix01/mcapitr-minecraft-server-status-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0",
+    "zod": "^4.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
