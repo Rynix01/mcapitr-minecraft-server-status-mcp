@@ -1,6 +1,12 @@
 # mcapitr-mcp
 
+[![mcapitr-mcp MCP server](https://glama.ai/mcp/servers/Rynix01/mcapitr-minecraft-server-status-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Rynix01/mcapitr-minecraft-server-status-mcp)
+
 Official **Model Context Protocol (MCP)** server for [MCAPI.TR](https://mcapi.tr) — let Claude, Cursor, Windsurf, VS Code, Antigravity, and any MCP-compatible AI assistant query live Minecraft server status, diagnose connection issues, inspect player history, browse trending servers, and generate live banners.
+
+## Try Online on Glama
+
+Browse all 8 tools, inspect the server quality score, or test the server live in your browser with the [MCP Inspector](https://glama.ai/mcp/inspector) on the [Glama MCP directory listing](https://glama.ai/mcp/servers/Rynix01/mcapitr-minecraft-server-status-mcp).
 
 - **Free & zero-config:** No API key or account required (`500 status requests/min` per IP).
 - **Full protocol coverage:** Java (1.7+), Legacy Java (< 1.7), Bedrock (**RakNet & NetherNet `/v1/join`**), Java UDP Query (`query=true` for plugins/software/map), Forge/FML mod lists, and **Minecraft 26.4** (`allowed-connection-ids` via `id@host` and `status-contact-details`).
